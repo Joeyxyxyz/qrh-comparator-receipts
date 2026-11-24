@@ -3,7 +3,7 @@
 #import "template.typ": *
 
 // Set the DOI here once it is assigned, as a string such as "10.5281/zenodo.1234567"; none prints no DOI line.
-#let paper-doi = none
+#let paper-doi = "10.5281/zenodo.24404551"
 
 #show: paper.with(
   title: [Receipted Comparator Checks of Two Lean Proofs on Zeros of the Riemann Zeta Function, with Formalizations of the Bohr–Landau Theorem and a Zero-Density Estimate],

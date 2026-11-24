@@ -37,7 +37,7 @@ A repeat depends on the servers that hold the pinned commits and Mathlib's prebu
 The record is the public repository https://github.com/Joeyxyxyz/qrh-comparator-receipts; everything said here refers to commit `9a6a1d9760847fb63e071c73b5f6c9c85f766653`, which corrects documents of the record as listed in~@sec-errata; this paper, its source and its review record were added to the repository in the commit after it.
 It holds the 21 tarballs (the kit, nine add-ons, eleven receipt bundles), the checksum file, the verifier, the register, unpacked copies of the kit and the add-ons under `sources/`, and the working notes of runs 7 to 11 under `notes/`.
 The 23 Lean files of the complete layer are in `sources/qrh-zeta23-addon-v6/`.
-This paper is deposited on Zenodo.
+This paper is deposited on Zenodo (DOI 10.5281/zenodo.24404551).
 The register and `NOTICE` speak of a "Zenodo record of 2026-10-29", a deposit of runs 1 to 6 prepared at that date; no file of the record gives a DOI for it, and this paper does not rely on it.
 The repository's `zenodo-metadata.json` describes the deposit of this paper with a snapshot of the record.
 The two artifacts under test are not redistributed; the scripts fetch them at the pinned commits~@openai-math #cite(<anthropic-formal-math>).

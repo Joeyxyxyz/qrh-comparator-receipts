@@ -5,8 +5,7 @@ kit, nine add-ons, eleven receipt bundles), every hash re-derivable with `./veri
 
 **The paper.** [`paper/Messina_2026_Receipted_Comparator_Checks.pdf`](paper/Messina_2026_Receipted_Comparator_Checks.pdf)
 describes this record as of commit `9a6a1d9`, with its source and its review record beside it
-(`paper/`). It is to be deposited on Zenodo with a snapshot of the record; the DOI will be added
-here.
+(`paper/`). It is deposited on Zenodo with a snapshot of the record: https://doi.org/10.5281/zenodo.24404551
 
 ## What this record is
 
