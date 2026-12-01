@@ -1,7 +1,7 @@
 # sha256 of every top-level file of this record except this one and README.md (which cites these hashes).
 # Check: sha256sum -c CHECKSUMS.sha256   (the unpacked copies under sources/ and the notes/ folder are not listed: the tarballs are canonical)
 c75666b5df7a332bb2c9d839e7872a51eb4f8d2ab905e41f8f9f0e28f811562d  .gitignore
-46a1509b238c7c1f9da229244694ddaa1ef3d475e3e638ec90c3eff069b418a9  DEPOSIT_MAP.md
+0b2cfb1ed47d9d072d92c7e59c5a84d60488dcaf3e0ff7e3be01f9d67317630e  DEPOSIT_MAP.md
 acdec80a53f64d284e1358abd6f6c96c3926b6e6c0a937f078a4847c7a9afd7c  LICENSE
 12935a2060234c9b46adf4dd2c339c9f1941cc45476649b45cdfd1e9ace14ba0  NOTICE
 e0745073e49e9e2d3620a4a6472c9757819ab163388f56ac1aaf253bd92c46ea  qrh-comparator-kit.tar.gz

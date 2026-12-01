@@ -147,7 +147,7 @@ does not decide whether a gap at such Δ implies RH. See `DEPOSIT_MAP.md` §10, 
 | `qrh-zeta23-addon-v4.tar.gz` / `qrh-zeta23-density-v4-receipt.tar.gz` | add-on v4 (Bohr–Landau for every δ > 0) and its report | `fb74e8a2…` / `0d1919e4…` |
 | `qrh-zeta23-addon-v5.tar.gz` / `qrh-zeta23-density-v5-receipt.tar.gz` | add-on v5 (the reservoir mass; a zero-density estimate with a power saving) and its report | `2d2cf058…` / `37a806b2…` |
 | `qrh-zeta23-addon-v6.tar.gz` / `qrh-zeta23-density-v6-receipt.tar.gz` | add-on v6 (the strip cube; no real zero of ζ in (0, 1)) and its report | `99575a1e…` / `ca07a500…` |
-| `DEPOSIT_MAP.md` | the register: what is proved, conditional, open, withdrawn, external; §10 the density field | `46a1509b…` |
+| `DEPOSIT_MAP.md` | the register: what is proved, conditional, open, withdrawn, external; §10 the density field | `0b2cfb1e…` |
 | `notes/density-field-2026-11-03/` | the working notes of runs 7–11: ledger, plans, the prose reviews, the extracted receipts and dry runs, the agent sources, the numeric exploration of the first 400 zeros (cascade and cube), the Aristotle contract | |
 | `CHECKSUMS.sha256`, `verify_deposit.sh` | full hashes; the verifier (hashes, verdicts, manifests, upstream statement files) | |
 | `LICENSE`, `NOTICE` | Apache-2.0 for what was authored for this record; third-party items and quoted material named | |

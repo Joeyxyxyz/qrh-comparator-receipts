@@ -653,6 +653,10 @@ Afterlife (MAP section 10; README line 176): "The Sturm–Liouville file of add-
 the standalone project github.com/Joeyxyxyz/sturm-liouville-comparator-run (simplicity plus the
 first oscillation step, Comparator-accepted 2026-11-03 ...)"; README: "accepted again on
 2026-11-03, Lean kernel and NanoDa". That project is outside the eleven runs.
+[Correction, 2026-12-01. The quoted sentence of the map was wrong about what the public project
+holds: it holds the simplicity theorem only. The oscillation step passed Comparator (Lean kernel
+and NanoDa) on the author's machine in a local copy, and that commit was never published. See
+the erratum of 2026-12-01 in `DEPOSIT_MAP.md` §10. The quotation is kept as it was read.]
 
 How the library uses it: only through `Schrodinger.lean` (section 5), where it shows that the
 levels of a hypothetical realization are simple eigenvalues. It was not judged in run 6.
@@ -692,7 +696,7 @@ MAP section 6 has four numbered items.
 1. A re-check of OpenAI's theorem: "An independent Comparator verification of OpenAI's 7/8 zero-free-region theorem (RECEIPT.md), with the MNF bridge compiled on top (BRIDGE.md)." (Framing rule 2 applies: README says "Not a first verification of either external result: both authors report Comparator runs of their own; these are repetitions by a second party".)
 2. A kernel-checked library: "establishing that the MNF gap hypothesis is equivalent to RH for every Δ > 3/8 and insufficient for every Δ ≤ 3/8, and (v2) that at every Δ it is exactly a zero-free strip next to the critical line; the multiplicity lemmas; the functional-equation symmetry of multiplicities; and the exact relation between Mathlib's `RiemannHypothesis` and the strip form." On definitions: "the v2 run lists no holes, so it is the run in which the definition bodies were compared by Comparator (before it, they were attested by the verbatim copy in the challenge and by the audit compile)."
 3. The limit: "Not RH, not simplicity, and no new technique toward either. The honest one-line summary: *the nullification framework re-expresses RH; it does not reduce it.*"
-4. Added 2026-11-03/04, about the later runs: "On the zeta23 tree: the density field formalized and kernel-checked; Bohr–Landau (1914) formalized from Mathlib and the tree's own approximate formula, so that the density-one theorem has exactly one hypothesis left, the gap; the MNF2 injection/ejection algebra and the strip model as proved bookkeeping; and the Sturm–Liouville simplicity theorem with its first oscillation step as a standalone Lake project (github.com/Joeyxyxyz/sturm-liouville-comparator-run). None of this bears on `SpectralGapHyp`, which is unchanged: RH for Δ ≥ 1/2, an open zero-free strip for 0 < Δ < 1/2."
+4. Added 2026-11-03/04, about the later runs: "On the zeta23 tree: the density field formalized and kernel-checked; Bohr–Landau (1914) formalized from Mathlib and the tree's own approximate formula, so that the density-one theorem has exactly one hypothesis left, the gap; the MNF2 injection/ejection algebra and the strip model as proved bookkeeping; and the Sturm–Liouville simplicity theorem with its first oscillation step as a standalone Lake project (github.com/Joeyxyxyz/sturm-liouville-comparator-run). None of this bears on `SpectralGapHyp`, which is unchanged: RH for Δ ≥ 1/2, an open zero-free strip for 0 < Δ < 1/2." [Correction, 2026-12-01: "with its first oscillation step" was wrong; the public project never held that step, whose commit stayed local. See the erratum of 2026-12-01 in `DEPOSIT_MAP.md` §10. The quotation is kept as it was read.]
 
 The equivalence in item 2 for $\Delta>\tfrac38$ depends on OpenAI's theorem (section 4); for
 "insufficient" see the caution in section 4.1.

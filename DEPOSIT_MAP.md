@@ -20,9 +20,10 @@ definitions, `37a806b20c4ef5abf9bed06f127746e46d2184b928a75a0efcaa06de1a5ef863`:
 a zero-density estimate with a power saving), v6
 `qrh-zeta23-density-v6-receipt.tar.gz` (ACCEPTED 2026-11-11 00:02–00:17 UTC, 534 theorems, 110
 definitions, `ca07a500aa8384b96b03f3480053cd48271bb157a04155de42342ca21254a90c`: the strip cube and the
-absence of real zeros of ζ in (0, 1)). This root copy is the current deposit map;
-the copies inside the add-on folders and inside the Zenodo record of 2026-10-29 are frozen with
-the add-on or record they belong to.
+absence of real zeros of ζ in (0, 1)). Revised 2026-12-01: an erratum on the standalone
+Sturm–Liouville project (§6 item 4 and §10); no receipt is affected. This root copy is the
+current deposit map; the copies inside the add-on folders and inside the Zenodo record of
+2026-10-29 are frozen with the add-on or record they belong to.
 
 Register tags: **[PROVED]** kernel-checked from Mathlib alone; **[PROVED | 7/8]** kernel-checked
 from Mathlib plus OpenAI's 7/8 theorem (exactly as reliable as the Comparator PASS in
@@ -154,7 +155,7 @@ zeros there.
    Bohr–Landau (1914) formalized from Mathlib and the tree's own approximate formula, so that the
    density-one theorem has exactly one hypothesis left, the gap; the MNF2 injection/ejection
    algebra and the strip model as proved bookkeeping; and the Sturm–Liouville simplicity theorem
-   with its first oscillation step as a standalone Lake project (github.com/Joeyxyxyz/sturm-liouville-comparator-run).
+   as a standalone Lake project (github.com/Joeyxyxyz/sturm-liouville-comparator-run).
    None of this bears on `SpectralGapHyp`, which is unchanged: RH for Δ ≥ 1/2, an open zero-free
    strip for 0 < Δ < 1/2.
 
@@ -307,8 +308,11 @@ sorry-free files (zeta23's own library, receipted in run 2), delegated by unfold
 restated over MNF's names. Nothing in §10 touches `SpectralGapHyp`, `AllZerosSimple` or the
 simple-zeros conjecture, uses the 7/8 theorem, or combines the two external results. The
 Sturm–Liouville file of add-on v3 lives on as the standalone project
-github.com/Joeyxyxyz/sturm-liouville-comparator-run (simplicity plus the first oscillation step,
-Comparator-accepted 2026-11-03; no completed Lean proof of the simplicity theorem was known to the
+github.com/Joeyxyxyz/sturm-liouville-comparator-run (the simplicity theorem, receipted here in
+the `MNF.RH` v3 run, `qrh-mnf-v3-receipt.tar.gz`, run 5 of the paper; Comparator accepted it
+again on 2026-11-03, with the Lean kernel and with NanoDa, in runs on the author's machine that
+are logged in that project and for which this record holds no receipt; no completed Lean proof
+of the simplicity theorem was known to the
 author as of 2026-11-03, see notes/density-field-2026-11-03 and the project's README).
 
 Erratum (2026-11-04). The report inside the run 9 bundle (`density-v4/MNF_DENSITY.md`, block
@@ -357,4 +361,22 @@ recomputes the exact law's value, 0.4243), and the eleven tabulated ordinates it
 constants "as recalled", not read from the tables. (9) The mean square on the lines σ > 1/2 was
 attributed here and in the README to Hardy and Littlewood without the source having been checked;
 it is now called classical. The paper (`paper/`) states each of these.
+
+Erratum (2026-12-01; no bundle is altered). From 2026-11-03 until this revision, §6 item 4 said
+that the standalone Sturm–Liouville project
+(github.com/Joeyxyxyz/sturm-liouville-comparator-run) holds the simplicity theorem "with its
+first oscillation step", and this section said that it holds "simplicity plus the first
+oscillation step" and called the two "Comparator-accepted 2026-11-03". The public project never
+held that step. A first oscillation step (`SturmLiouville/Oscillation.lean`: the zeros of an
+eigenfunction are simple, and a Sturm comparison) was added to the author's local copy of the
+project on 2026-11-03 and passed Comparator there the same day (ten theorems: the four of the
+simplicity theorem and six of the new file; with the Lean kernel and with NanoDa, on the
+author's machine), but that commit was never published: the public project holds the simplicity
+theorem only, unchanged since its commit `41c14e7` of 2026-11-03. For the simplicity theorem the
+acceptances of 2026-11-03 stand: they are the two runs (Lean kernel; NanoDa) logged in that
+project (`comparator-precheck-2026-11-03.log`), for which this record holds no receipt, as the
+paper says; the theorem's receipted run in this record is the `MNF.RH` v3 run
+(`qrh-mnf-v3-receipt.tar.gz`). Both sentences are corrected above. The review record of the paper quotes the old wording
+(`paper/review/facts/mnf.md`); the quotations are kept and marked. The paper cites commit
+`9a6a1d9`, which has the old wording; the paper itself does not repeat it.
 
